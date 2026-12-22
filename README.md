@@ -11,7 +11,7 @@ We grant newcomers, just like you! Want to join? Alright and of course! We offer
 
 We will be coming here for you, your friends, even the world! 
 
-https://Không Có Tiêu Đề17_20261218122629
+Không Có Tiêu Đề17_20261218122629.png
 
 Even you give up, you can do it many times! 
 
