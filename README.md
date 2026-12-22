@@ -5,13 +5,10 @@ ABOUT US!
 
 DNST / Dynasty Defense Force is a parallel × Japan themed regiment - where people can talk, chat, even fun minigames.
 
-Không Có Tiêu Đề22_20261221173111.png
 
 We grant newcomers, just like you! Want to join? Alright and of course! We offer you cool uniforms, awesome minigames and more! 
 
 We will be coming here for you, your friends, even the world! 
-
-Không Có Tiêu Đề17_20261218122629.png
 
 Even you give up, you can do it many times! 
 
