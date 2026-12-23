@@ -3,7 +3,7 @@ We are the Dynasty Force! Let's be a great star and be our today!
 
 ABOUT US!
 
-DNST / Dynasty Defense Force is a parallel × Japan themed regiment - where people can talk, chat, even fun minigames.
+DNST / Dynasty Defense Force is a parallel themed regiment - where people can talk, chat, even fun minigames.
 
 
 We grant newcomers, just like you! Want to join? Alright and of course! We offer you cool uniforms, awesome minigames and more! 
